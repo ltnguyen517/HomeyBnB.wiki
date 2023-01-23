@@ -1,1 +1,1 @@
-![homeybnb](https://user-images.githubusercontent.com/105475647/214082411-8e1a311d-2f03-46b3-816a-31184d0af851.jpeg)
+<img width="742" alt="airbnb_dbdiagram" src="https://user-images.githubusercontent.com/105475647/214082861-87536909-d24c-4bd6-aaa2-7af97b8654ae.png">
